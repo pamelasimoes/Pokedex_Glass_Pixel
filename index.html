@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex Glass Pixel</title>
+    <!-- Google Fonts Pixel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="pokedex-wrapper">
+        <div class="container">
+
+            <!-- Pokédex Header with Camera & LEDs -->
+            <div class="pokedex-header">
+                <div class="camera-lens-outer">
+                    <div class="camera-lens-inner">
+                        <div class="camera-glare"></div>
+                    </div>
+                </div>
+                <div class="pokedex-leds">
+                    <span class="led red"></span>
+                    <span class="led yellow"></span>
+                    <span class="led green"></span>
+                </div>
+                <div class="pokedex-title">POKÉDEX</div>
+            </div>
+
+            <div class="pokedex-hinge-bar"></div>
+
+            <!-- Pesquisa / Search Section -->
+            <div class="pesquisa">
+                <p class="frase">Quem é esse Pokémon?!</p>
+                <div class="search-box">
+                    <input type="text" id="input" placeholder="Digite id ou nome..." autocomplete="off">
+                    <button id="btnPesquisar">PESQUISAR!</button>
+                </div>
+            </div>
+
+            <!-- Info Container / LCD Screen area -->
+            <div class="info">
+                <!-- Barra de Carregamento / Progresso da Pesquisa -->
+                <div class="bar-container" id="barContainer">
+                    <div class="bar-info">
+                        <span id="barStatus">BUSCANDO POKÉMON...</span>
+                        <span id="barPercentage">0%</span>
+                    </div>
+                    <div class="bar-track">
+                        <div class="bar-fill" id="barFill"></div>
+                    </div>
+                </div>
+
+                <!-- Mensagem de Erro -->
+                <div class="campoErro">
+                    <div class="error-content">
+                        <span class="error-badge">ERRO</span>
+                        <strong id="erroMsg"></strong>
+                    </div>
+                    <button id="btnFechar" aria-label="Fechar mensagem de erro">X</button>
+                </div>
+
+                <!-- Visual Screen for Pokemon Image -->
+                <div class="campo screen-campo">
+                    <div class="lcd-screen-frame">
+                        <div class="screen-indicators">
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                        </div>
+                        <div id="img"></div>
+                        <div class="screen-speaker">
+                            <span></span><span></span><span></span><span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pokemon Stats Grid -->
+                <div class="stats-grid">
+                    <div class="campo">
+                        <strong>Número:</strong>
+                        <span id="numPokemon"></span>
+                    </div>
+                    <div class="campo">
+                        <strong>Nome:</strong>
+                        <span id="nome"></span>
+                    </div>
+                    <div class="campo">
+                        <strong>Peso:</strong>
+                        <span id="peso"></span>
+                    </div>
+                    <div class="campo">
+                        <strong>Altura:</strong>
+                        <span id="altura"></span>
+                    </div>
+                    <div class="campo">
+                        <strong>Tipos:</strong>
+                        <span id="tipos"></span>
+                    </div>
+                    <div class="campo">
+                        <strong>HP:</strong>
+                        <span id="hp"></span>
+                    </div>
+                    <div class="campo">
+                        <strong>Ataque:</strong>
+                        <span id="ataque"></span>
+                    </div>
+                    <div class="campo">
+                        <strong>Defesa:</strong>
+                        <span id="defesa"></span>
+                    </div>
+                    <div class="campo">
+                        <strong>Velocidade:</strong>
+                        <span id="velocidade"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Retro Hardware Decor (D-Pad & Buttons) -->
+            <div class="pokedex-footer-decor">
+                <div class="dpad">
+                    <div class="dpad-up"></div>
+                    <div class="dpad-middle">
+                        <div class="dpad-left"></div>
+                        <div class="dpad-center"></div>
+                        <div class="dpad-right"></div>
+                    </div>
+                    <div class="dpad-down"></div>
+                </div>
+                <div class="pokedex-keypad">
+                    <div class="keypad-grid">
+                        <span></span><span></span><span></span><span></span>
+                        <span></span><span></span><span></span><span></span>
+                    </div>
+                    <div class="pill-buttons">
+                        <span class="pill-btn blue"></span>
+                        <span class="pill-btn red"></span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
